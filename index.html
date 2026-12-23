@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Little Forest</title>
+<meta name="description" content="A wellness app that turns small daily activities into a growing tree.">
+<meta name="theme-color" content="#1f4e20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" aria-live="polite">
+  <main id="screen"></main>
+  <nav id="nav" aria-label="Main">
+    <button data-go="home" style="left:7%"><span></span></button>
+    <button data-go="map" style="left:23.5%"><span></span></button>
+    <button data-go="camera" class="cam"><span></span></button>
+    <button data-go="chat" style="right:23.5%"><span></span></button>
+    <button data-go="profile" style="right:7.5%"><span></span></button>
+  </nav>
+  <div id="modal" hidden></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="vendor/ort.wasm.min.js" defer></script>
+<script src="classify.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
